@@ -1,11 +1,11 @@
 {
-    "version": "5.3.2",
-    "notes": "5.3.2",
-    "pub_date": "2026-12-11T21:00:00Z",
+    "version": "5.3.3",
+    "notes": "5.3.3",
+    "pub_date": "2026-12-12T21:00:00Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZHUxTGg3V042MUk1Mm1kQWUvMHo2alZITTM5YllGR0t0UDR0TXR0clF3SGVERUg2MHhGcERoV2xyaXRSYlZVRUxNR0RGbCthS2Rqa3M0UWN5Ymtoajg0UWt2dnZZdUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk2NDgyCWZpbGU6U2NhZGEgU3lzdGVtXzUuMy4yX3g2NC1zZXR1cC5leGUKaWtWMFBUcDVvdWo3WmQ1UFdsWDB1MEYyMXRuTFpXY0gyazlyWDE2a2NjRHV3eEhUZjZRb0lHc2syQ0ZMeGJaaElxM2k2SGVTc01rS2FqUGxiQ3ZCQkE9PQo=",
-            "url": "https://github.com/vantinh2292/scada_system/releases/download/v5.3.2/Scada.System_5.3.2_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZHUxTGg3V042MUJLcmRpTFMwV3RYZWdOZmd1VS9VU0FBMDBndkF0L1cvREtvWGRHMlJkbjVGRU9vQ0ZHbW1xd1pyQ1ZsaG5Wc29VZXJKL1lGWHBTeURVdjZERjU5VFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDgwMzYxCWZpbGU6U2NhZGEgU3lzdGVtXzUuMy4zX3g2NC1zZXR1cC5leGUKL1VwRFhYVDlEb2pjckdNTEd1MjdpQ3VmUW9RQi8yTDI0bDBZcEdhZ05XNWthVm9vRzRJNVNQS0JJVFRPNkRFL041MHhYMWQ0K0xpMi81K1I2TThPQ3c9PQo=",
+            "url": "https://github.com/vantinh2292/scada_system/releases/download/v5.3.3/Scada.System_5.3.3_x64-setup.exe"
         },
         "linux-x86_64": {
             "signature": "NỘI_DUNG_FILE_.sig_CỦA_BẢN_LINUX",
